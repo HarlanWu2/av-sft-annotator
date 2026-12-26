@@ -1,0 +1,11 @@
+# Allow only reviewed source and documentation. Runtime files stay local.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/docs/
+!/docs/*.md
+!/pipeline/
+!/pipeline/*.py
+!/tests/
+!/tests/test_*.py
